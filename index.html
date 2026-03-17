@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Rotina - Lista </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1> Rotina // Lista </h1>
+        
+        <div class="progress-container">
+            <div class="progress-header">
+                <span>Nível de Sincronização</span>
+                <span id="progress-text">0%</span>
+            </div>
+            <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="progress-fill"></div>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="task-input" placeholder="Adicionar novo hábito ou tarefa..." onkeypress="handleKeyPress(event)">
+            <button onclick="addTask()">Adicionar</button>
+        </div>
+
+        <ul class="task-list" id="task-list">
+            </ul>
+
+        <div class="actions">
+            <button class="reset-btn" onclick="resetDay()">⟳ Reiniciar Dia</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
